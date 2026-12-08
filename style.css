@@ -1,0 +1,41 @@
+/* ポイ単のサイト：アプリと同じ「和紙」（明るい）と「夜桜」（暗い）の色。端末の設定で自動で切り替わる */
+:root {
+  --bg: #f2ece1; --panel: #f9f5ee; --line: #e0d5c3;
+  --text: #3a322b; --sub: #847769;
+  --acc: #b85d78; --accText: #9e4862; --accSoft: #f5e2e6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #18171d; --panel: #211f27; --line: #35323c;
+    --text: #ebe5df; --sub: #a39b97;
+    --acc: #e3a3b4; --accText: #eab3c1; --accSoft: #3a2a31;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  font-size: 1.0625rem; line-height: 1.8;
+}
+.wrap { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
+header { margin-bottom: 32px; }
+.mark { display: inline-block; font-weight: 800; font-size: 1.75rem; letter-spacing: .06em; color: var(--text); text-decoration: none; }
+.mark small { display: block; font-size: .8125rem; font-weight: 600; letter-spacing: .12em; color: var(--sub); }
+h1 { font-size: 1.375rem; line-height: 1.4; letter-spacing: .04em; margin: 0 0 6px; }
+.date { color: var(--sub); font-size: .875rem; margin: 0 0 28px; }
+h2 { font-size: 1.0625rem; line-height: 1.4; margin: 36px 0 8px; padding-left: 12px; border-left: 3px solid var(--acc); }
+p, li { margin: 0 0 12px; }
+ul { padding-left: 1.2em; margin: 0 0 12px; }
+a { color: var(--accText); text-underline-offset: 3px; }
+.box { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 16px 0; }
+.lead { font-size: 1.125rem; line-height: 1.7; }
+nav.links { display: grid; gap: 12px; margin-top: 28px; }
+nav.links a {
+  display: block; min-height: 44px; padding: 14px 18px; border-radius: 12px;
+  background: var(--panel); border: 1px solid var(--line); color: var(--text); text-decoration: none; font-weight: 700;
+}
+nav.links a span { display: block; font-weight: 400; font-size: .875rem; color: var(--sub); }
+.q { font-weight: 700; margin: 20px 0 4px; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--sub); font-size: .8125rem; }
+footer a { color: var(--sub); }
